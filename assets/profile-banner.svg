@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360" role="img" aria-labelledby="title desc">
+  <title id="title">Manivardhan Reddy — software and data engineering</title>
+  <desc id="desc">Dark teal banner with a subtle grid, data graphics, and emerald and orange accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a1b"/>
+      <stop offset="0.55" stop-color="#0b3433"/>
+      <stop offset="1" stop-color="#102923"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4a7"/>
+      <stop offset="0.72" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#72e3c2" stroke-opacity=".10" stroke-width="1"/>
+      <circle cx="1" cy="1" r="1.5" fill="#72e3c2" fill-opacity=".25"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#16a085" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#16a085" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1500" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1500" height="360" rx="28" fill="url(#grid)"/>
+  <ellipse cx="1270" cy="190" rx="340" ry="260" fill="url(#glow)"/>
+
+  <path d="M0 300 C250 240 400 340 650 285 S1080 230 1500 285" fill="none" stroke="#2dd4a7" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M0 320 C270 260 440 360 700 305 S1140 255 1500 305" fill="none" stroke="#fb923c" stroke-opacity=".22" stroke-width="2"/>
+
+  <g opacity=".82" transform="translate(1110 68)">
+    <rect x="0" y="0" width="300" height="210" rx="18" fill="#061716" fill-opacity=".42" stroke="#5eead4" stroke-opacity=".25"/>
+    <path d="M34 158H268M48 140V105M91 140V82M134 140V116M177 140V58M220 140V38" stroke="url(#accent)" stroke-width="17" stroke-linecap="round"/>
+    <path d="M34 55L88 83L132 47L176 63L222 31L264 44" fill="none" stroke="#a3e635" stroke-width="3"/>
+    <circle cx="264" cy="44" r="5" fill="#fb923c"/>
+    <path d="M34 178H266" stroke="#5eead4" stroke-opacity=".3"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="92" y="128" fill="#b8f3df" font-size="18" font-weight="700" letter-spacing="5">PYTHON • DATA • MOBILE</text>
+    <text x="88" y="198" fill="#ffffff" font-size="56" font-weight="700">Manivardhan Reddy</text>
+    <rect x="92" y="225" width="435" height="5" rx="3" fill="url(#accent)"/>
+    <text x="92" y="272" fill="#d3e9e1" font-size="22">Backend Developer · Data Engineer · Android Builder</text>
+  </g>
+
+  <g transform="translate(92 310)" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    <rect width="104" height="28" rx="14" fill="#123d38" stroke="#2dd4a7" stroke-opacity=".55"/>
+    <text x="52" y="19" text-anchor="middle" fill="#b8f3df">BACKEND</text>
+    <rect x="116" width="112" height="28" rx="14" fill="#263b20" stroke="#a3e635" stroke-opacity=".55"/>
+    <text x="172" y="19" text-anchor="middle" fill="#e5f6bd">DATA</text>
+    <rect x="240" width="110" height="28" rx="14" fill="#3a2b1c" stroke="#fb923c" stroke-opacity=".6"/>
+    <text x="295" y="19" text-anchor="middle" fill="#ffdfbd">ANDROID</text>
+  </g>
+</svg>
