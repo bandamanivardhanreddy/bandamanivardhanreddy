@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Manivardhan Reddy — Python, data, and mobile development">
+<img src="./assets/profile-banner.svg" width="100%" alt="Manivardhan Reddy — backend, data, and mobile development">
 
-<img src="./assets/profile-mascot.png" width="310" alt="Chameleon mascot reviewing analytics and documents">
+<img src="./assets/profile-mascot.png" width="260" alt="Chameleon mascot reviewing analytics and documents">
 
 <br>
 
@@ -34,9 +34,11 @@ I work across the data lifecycle: ingesting information from APIs, databases, JS
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 📄 ScannerOwl
+<img src="./assets/scannerowl.png" width="180" alt="ScannerOwl mascot">
+
+### ScannerOwl
 
 ![Live](https://img.shields.io/badge/STATUS-LIVE-16A34A?style=flat-square)
 
@@ -45,9 +47,11 @@ An Android document scanner and PDF toolkit for scanning, organizing, merging, s
 [**View source**](https://github.com/bandamanivardhanreddy/ScannerOwl) · [**Google Play**](https://play.google.com/store/apps/details?id=com.scannerowl)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 🧮 Bilingual Calculator
+<img src="./assets/bilingual-calculator.png" width="180" alt="Bilingual Calculator lion mascot">
+
+### Bilingual Calculator
 
 ![Live](https://img.shields.io/badge/STATUS-LIVE-16A34A?style=flat-square)
 
@@ -60,7 +64,7 @@ A multilingual Android calculator with everyday arithmetic, scientific functions
 <tr>
 <td width="50%" valign="top">
 
-### 📚 DocumentFrontier
+### DocumentFrontier
 
 ![Live](https://img.shields.io/badge/STATUS-LIVE-16A34A?style=flat-square)
 ![Active development](https://img.shields.io/badge/DEVELOPMENT-ACTIVE-0F766E?style=flat-square)
@@ -70,9 +74,11 @@ A document-conversion application built around a normalization, internal-model, 
 [**Website**](https://sites.google.com/view/documentfrontier/home) · [**Google Play**](https://play.google.com/store/apps/details?id=com.documentfrontier&pcampaignid=web_share)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### ✉️ Bluejay Email
+<img src="./assets/bluejay-email.png" width="180" alt="Bluejay Email mascot">
+
+### Bluejay Email
 
 ![In development](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F97316?style=flat-square)
 
